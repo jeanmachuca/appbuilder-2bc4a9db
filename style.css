@@ -29,3 +29,16 @@ body {
 .product p {
     margin-bottom: px;
 }
+
+.buy-now {
+    background-color: #CAF;
+    color: #fff;
+    padding: px px;
+    border: none;
+    border-radius: px;
+    cursor: pointer;
+}
+
+.buy-now:hover {
+    background-color: #ee;
+}
