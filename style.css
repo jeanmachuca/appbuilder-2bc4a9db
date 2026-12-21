@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    margin: px;
+    width: px;
+    text-align: center;
+}
+
+.product img {
+    width: %;
+    height: px;
+    object-fit: cover;
+    border-radius: px;
+}
+
+.product h {
+    margin-top: px;
+}
+
+.product p {
+    margin-bottom: px;
+}
